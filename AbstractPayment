@@ -1,0 +1,15 @@
+public abstract class AbstractPaymentGateway implements PaymentGateway {
+
+    protected String gatewayName;
+
+    public AbstractPaymentGateway(String gatewayName) {
+        this.gatewayName = gatewayName;
+    }
+
+    public void displayGateway() {
+        System.out.println("Using payment gateway: " + gatewayName);
+    }
+
+    // Abstract method (must be implemented by subclasses)
+    public abstract void pay(double amount);
+}

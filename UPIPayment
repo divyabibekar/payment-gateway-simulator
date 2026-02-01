@@ -1,0 +1,13 @@
+public class UPIPayment extends AbstractPaymentGateway {
+
+    public UPIPayment() {
+        super("UPI Gateway");
+    }
+
+    @Override
+    public void pay(double amount) {
+        displayGateway();
+        System.out.println("Processing UPI payment of ₹" + amount);
+        System.out.println("Payment successful!\n");
+    }
+}

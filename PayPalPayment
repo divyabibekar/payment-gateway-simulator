@@ -1,0 +1,13 @@
+public class PayPalPayment extends AbstractPaymentGateway {
+
+    public PayPalPayment() {
+        super("PayPal Gateway");
+    }
+
+    @Override
+    public void pay(double amount) {
+        displayGateway();
+        System.out.println("Processing PayPal payment of ₹" + amount);
+        System.out.println("Payment successful!\n");
+    }
+}

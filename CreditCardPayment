@@ -1,0 +1,13 @@
+public class CreditCardPayment extends AbstractPaymentGateway {
+
+    public CreditCardPayment() {
+        super("Credit Card Gateway");
+    }
+
+    @Override
+    public void pay(double amount) {
+        displayGateway();
+        System.out.println("Processing credit card payment of ₹" + amount);
+        System.out.println("Payment successful!\n");
+    }
+}

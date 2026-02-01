@@ -1,0 +1,12 @@
+public class PaymentSimulator {
+    public static void main(String[] args) {
+
+        PaymentGateway creditCard = new CreditCardPayment();
+        PaymentGateway upi = new UPIPayment();
+        PaymentGateway paypal = new PayPalPayment();
+
+        creditCard.pay(1500.00);
+        upi.pay(750.50);
+        paypal.pay(3200.75);
+    }
+}
